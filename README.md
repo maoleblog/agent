@@ -1,3 +1,7 @@
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> 68a7f87a03bf94705013bfba7124de34d0d59945
 # python
 
 [TOC]
@@ -113,6 +117,7 @@ else:
 
 # 循环语句
 
+<<<<<<< HEAD
 `while`,`for`
 
 `while else`,`for else`：这两种情况是没有遇到`break`的时候执行。
@@ -354,3 +359,12 @@ print(list1)
 ```
 
 ![image-20220725145940877](https://s2.loli.net/2022/07/25/tUnBdrZj8p6LMNG.png)
+=======
+while , for 
+
+# 列表
+=======
+# py
+python 学习笔记的记录
+>>>>>>> 85a0f187b89689147b8996de83b7b3391bd7a400
+>>>>>>> 68a7f87a03bf94705013bfba7124de34d0d59945
